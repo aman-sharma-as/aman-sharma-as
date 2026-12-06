@@ -24,7 +24,7 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 ### ⚙️ Backend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,java,python" />
+  <img src="https://skillicons.dev/icons?i=spring,java,nodejs,express,python" />
 </p>
 
 ### 🗄️ Database & Tools
@@ -38,7 +38,7 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img height="160px" src="https://github-stats-extended.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="155px" src="https://github-stats-extended.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="200px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aman-sharma-as&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
@@ -47,7 +47,7 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aman-sharma-as&theme=tokyonight&hide_border=true" />
 </p>
-
+---
 # 🏆 Coding Profiles
 
 <p align="center">
