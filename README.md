@@ -38,8 +38,8 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aman-sharma-as&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="120px" src="https://github-stats-extended.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="120px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aman-sharma-as&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🔥 GitHub Contribution Streak
@@ -47,14 +47,6 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aman-sharma-as&theme=tokyonight&hide_border=true" />
 </p>
-
-## 📈 Contribution Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aman-sharma-as&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
----
 
 # 🏆 Coding Profiles
 
@@ -69,17 +61,12 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 
 ---
 
-# 🏅 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aman-sharma-as&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies" />
-</p>
-
----
-
 # 🤝 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/aman-sharma-as/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/aman-sharma-as">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
