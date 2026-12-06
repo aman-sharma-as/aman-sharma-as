@@ -1,14 +1,13 @@
 Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" style="max-width: 100%"> My name is Aman Sharma 
 ============================
 
-Full Stack Developer, Data Analyst
+Full Stack Developer
 ----------------------------------
 
-I've been learning code for 6 years. During my 2nd year of Engineering course. I found my fullest interest in Full Stack Development and my honors course Big Data Analytics. I am forward to seeing myself in these fields and making good projects which can help us in daily life ease.
+I've been learning code for 6 years. During my 2nd year of Engineering course. I have developed a keen interest in Full-Stack Development. I am forward to seeing myself in these fields and making good projects which can help us in daily life ease.
 
 * 🌍  I'm based in Uttar Pradesh, India
-* 🧠  I'm learning B.E. Honors in Big Data Analytics Certified with IBM
-* 🤝  I'm open to collaborating on Web Apps and Data Science Projects
+* 🤝  I'm open to collaborating on Web Apps
 
 ### Skills
 
