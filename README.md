@@ -47,7 +47,9 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aman-sharma-as&theme=tokyonight&hide_border=true" />
 </p>
+
 ---
+
 # 🏆 Coding Profiles
 
 <p align="center">
