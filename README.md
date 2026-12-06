@@ -38,7 +38,7 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img height="1600px" src="https://github-stats-extended.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160px" src="https://github-stats-extended.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="200px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aman-sharma-as&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
