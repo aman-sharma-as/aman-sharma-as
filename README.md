@@ -40,8 +40,8 @@ I've been learning code for 6 years. During my 2nd year of Engineering course. I
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman-sharma-as&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://streak-stats.demolab.com?user=aman-sharma-as&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
 <p align="center">
