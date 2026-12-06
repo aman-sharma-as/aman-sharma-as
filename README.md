@@ -51,7 +51,6 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 ---
 
 # 🏆 Coding Profiles
-
 <p align="center">
   <a href="https://leetcode.com/u/aman_sharma_as/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
@@ -64,7 +63,6 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 ---
 
 # 🤝 Connect With Me
-
 <p align="center">
   <a href="https://www.linkedin.com/in/aman-sharma-as/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
