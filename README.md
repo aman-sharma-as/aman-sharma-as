@@ -36,9 +36,18 @@ I've been learning code for 6 years. During my 2nd year of Engineering course. I
 <b>My GitHub Stats</b>
 
 
-## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true)
+## 📊 GitHub Analytics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aman-sharma-as&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman-sharma-as&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 
-<a href="https://github.com/aman-sharma-as" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aman-sharma-as&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aman-sharma-as&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aman-sharma-as&theme=tokyonight" />
+</p>
